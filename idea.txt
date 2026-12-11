@@ -1,1 +1,0 @@
-Compylation: Python bytecode to llvm IR transpiler (possibly support direct linking with C files during compilation) ((acronym for fun): Compiled Output for Multi-language Python-Linked Ahead-of-Time Integration and Optimization Nexus)
